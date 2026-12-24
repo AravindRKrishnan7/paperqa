@@ -1,0 +1,9 @@
+{
+  "1": {"choice": "c"},
+  "2": {"contains": ["8"]},
+  "3": {"contains": ["trust|pretend|imperson", "password|bank|detail"]},
+  "4": {"not_found": true},
+  "5a": {"contains": ["syn", "ack"]},
+  "5b": {"contains": ["connectionless", "reliab|guarantee"]},
+  "6": {"contains": ["public", "private", "same key|single key|shared key|one key"]}
+}
